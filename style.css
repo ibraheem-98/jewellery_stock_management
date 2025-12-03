@@ -1,0 +1,152 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f8f8fc;
+  color: #27282a;
+}
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin: 2rem 0 1.5rem;
+}
+main#app {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+/* Additional UI areas for lists, forms, and images will be added later */
+form#item-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  margin-bottom: 2em;
+  background: #f0f2f6;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+}
+form#item-form > div {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+}
+form#item-form label {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+#item-form input[type="text"],
+#item-form input[type="number"] {
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  background: #fff;
+}
+#item-form input[type="file"] {
+  padding: 2px 0;
+}
+#item-form button {
+  margin-top: 1.6em;
+  padding: 0.6em 1.4em;
+  background: #5893df;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#item-form button:hover {
+  background: #3d7fc2;
+}
+#items-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+  gap: 2em;
+  margin-top: 1.5em;
+}
+.item-card {
+  background: #f7fafd;
+  border-radius: 5px;
+  box-shadow: 0 1px 5px rgba(43,64,80,0.03);
+  padding: 1.2em 1em 1em 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+.item-card img.item-img {
+  max-width: 100px;
+  max-height: 100px;
+  border-radius: 4px;
+  margin-bottom: 0.7em;
+  border: 1px solid #eee;
+}
+.item-card .details {
+  text-align: center;
+  margin-bottom: 1em;
+}
+.item-card .details strong {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 1.08em;
+}
+.item-card .details .price {
+  color: #347b36;
+  font-weight: 500;
+}
+.item-card .actions {
+  display: flex;
+  gap: 0.5em;
+}
+.item-card button {
+  background: #efefef;
+  border: 1px solid #bbb;
+  color: #27282a;
+  padding: 0.4em 1.1em;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-weight: 500;
+}
+.item-card button.sell-btn {
+  background: #32b242;
+  color: #fff;
+  border-color: #259c33;
+}
+.item-card button.sell-btn:hover {
+  background: #259c33;
+}
+.item-card button.edit-btn {
+  background: #5893df;
+  color: #fff;
+  border-color: #3d7fc2;
+}
+.item-card button.edit-btn:hover {
+  background: #3d7fc2;
+}
+.item-card button.delete-btn {
+  background: #eb3f2f;
+  color: #fff;
+  border-color: #c61c12;
+}
+.item-card button.delete-btn:hover {
+  background: #c61c12;
+}
+@media (max-width: 700px) {
+  main#app {
+    padding: 1em 0.3em;
+  }
+  #items-list {
+    grid-template-columns: 1fr;
+    gap: 1em;
+  }
+  form#item-form {
+    flex-direction: column;
+    gap: 0.6em;
+  }
+  .item-card {
+    padding: 1em 0.6em 0.9em 0.6em;
+  }
+}

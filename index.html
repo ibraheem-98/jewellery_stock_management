@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jewellery Stock Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Jewellery Stock Management System</h1>
+  <main id="app">
+    <section id="add-edit-section">
+      <h2 id="form-title">Add Jewellery Item</h2>
+      <form id="item-form">
+        <input type="hidden" id="item-id" />
+        <div>
+          <label>Name:</label>
+          <input type="text" id="name" required />
+        </div>
+        <div>
+          <label>Description:</label>
+          <input type="text" id="description" />
+        </div>
+        <div>
+          <label>Price:</label>
+          <input type="number" id="price" min="0" step="0.01" required />
+        </div>
+        <div>
+          <label>Stock:</label>
+          <input type="number" id="stock" min="1" required />
+        </div>
+        <div>
+          <label>Image:</label>
+          <input type="file" id="image" accept="image/*" />
+          <img id="preview" src="" alt="Preview" style="display:none; max-width: 80px; max-height:80px;" />
+        </div>
+        <button type="submit" id="save-btn">Add Item</button>
+        <button type="button" id="cancel-edit" style="display:none;">Cancel</button>
+      </form>
+    </section>
+    <section id="list-section">
+      <h2>Stock List</h2>
+      <div id="items-list"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
